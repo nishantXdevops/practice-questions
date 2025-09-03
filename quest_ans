@@ -1,0 +1,38 @@
+#  What is a Security Group in AWS?
+   A Security Group is a virtual firewall in AWS that controls inbound and outbound traffic for resources like EC2 instances.
+
+#  what is a firewall in aws?
+   A firewall in AWS is a security system that monitors and controls incoming and outgoing network traffic based on predefined security rules.
+
+#  what is volume in aws? 
+   In AWS, a Volume is a block storage device (EBS – Elastic Block Store) that you can attach to an EC2 instance to store data like files, databases, or applications.”
+
+#  What is an EC2 instance in AWS?
+   An EC2 instance in AWS is a virtual server that provides compute power to run applications. 
+
+#  what is an elastice ip?
+   Elastic IP in AWS is a static IPv4 address that you can associate with an EC2 instance, so it remains the
+
+#  What is DevOps?
+   DevOps is a culture and set of practices that combines development and operations to deliver software faster and more reliably.
+
+#  what is docker?
+   Docker is a platform that allows you to package an application with its dependencies into containers so it can run anywhere.
+
+#  what is github?
+   GitHub is a cloud-based platform for hosting Git repositories, where developers can store, share, and collaborate on code.
+
+#  What is Jenkins?
+   Jenkins is an open-source automation tool used for building, testing, and deploying applications. 
+
+#  What is Kubernetes?
+   Kubernetes is a container orchestration tool used to manage and scale containers  automatically.  
+
+#   What is Ansible?
+    Ansible is an open-source tool for automation, configuration management, and application deployment.      
+
+#   What is Terraform?
+    Terraform is an Infrastructure as Code (IaC) tool used to create and manage cloud resources.
+
+#   what is workflow?
+    A workflow is a series of steps or tasks that are executed in a specific order to complete a process.
